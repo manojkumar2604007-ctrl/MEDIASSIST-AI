@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 47% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 47% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 47% 14%;
+    --primary: 214 78% 28%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 202 92% 95%;
+    --secondary-foreground: 214 78% 24%;
+    --muted: 210 38% 96%;
+    --muted-foreground: 215 20% 42%;
+    --accent: 146 64% 94%;
+    --accent-foreground: 155 68% 24%;
+    --destructive: 0 78% 52%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 30% 89%;
+    --input: 210 30% 89%;
+    --ring: 201 89% 46%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
